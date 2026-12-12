@@ -6,5 +6,5 @@ do
     total=$((total + i))
 done
 
-echo "Hello from Bash"
+echo "Hello from branch1"
 echo "Sum = $total"
