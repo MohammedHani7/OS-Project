@@ -1,4 +1,4 @@
-// sum of numbers from 1 to 10
+// sum program in C
 #include <stdio.h>
 
 int main() {
